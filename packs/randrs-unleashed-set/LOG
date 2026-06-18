@@ -1,0 +1,7 @@
+2026/06/17-23:51:44.800 52b4 Recovering log #217
+2026/06/17-23:51:44.841 52b4 Delete type=0 #217
+2026/06/17-23:51:44.841 52b4 Delete type=3 #215
+2026/06/17-23:58:42.483 486c Level-0 table #222: started
+2026/06/17-23:58:42.483 486c Level-0 table #222: 0 bytes OK
+2026/06/17-23:58:42.494 486c Delete type=0 #220
+2026/06/17-23:58:42.517 486c Manual compaction at level-0 from '!folders!AUo80IT4QAE1goMu' @ 72057594037927935 : 1 .. '!items!ujfeGKc3sCNNpKZN' @ 0 : 0; will stop at (end)
